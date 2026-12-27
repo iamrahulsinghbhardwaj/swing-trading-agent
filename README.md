@@ -8,6 +8,12 @@ A guide for swing trading NSE shares, built brick by brick to learn AI engineeri
 - [The bricks](docs/BRICKS.md): what each one builds, teaches and needs to be done
 - [Brick 1 lesson](docs/lessons/brick-01.md)
 
+## How it works
+
+<img src="docs/images/flow.png" alt="Flow: a timer starts one Python job that loads NSE prices and filings, reads the filings, applies the rules, has an AI analyst review the shortlist, then saves and emails the calls. You trade on Groww and log it, which feeds the next run." width="640">
+
+This is the finished system, not what runs today. Purple uses AI, green is you, and the dotted line is what happens when data is missing. The AI analyst is the only agent.
+
 ## Setup
 
 Needs [uv](https://docs.astral.sh/uv/). It installs Python 3.12 for you.
