@@ -74,3 +74,7 @@ CI runs these checks and a secret scan on every pull request and every push to `
 ## Disclaimer
 
 A personal engineering project, not investment advice.
+
+## Copyright
+
+© 2026 Rahul Singh Bharadwaj. All rights reserved. Shared for viewing, not for reuse.
