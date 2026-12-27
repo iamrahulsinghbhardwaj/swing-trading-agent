@@ -10,9 +10,7 @@ I am learning AI engineering by building this. Code under `byhand/` is mine to w
 
 ## Never commit
 
-- Keys, tokens, passwords, or a filled-in `.env`
-- My trades, positions, balances or broker details
-- Anything about my employer or from my work
+- Secrets, personal data or proprietary information
 
 `uv run python -m scripts.check_secrets` must pass before a commit.
 
