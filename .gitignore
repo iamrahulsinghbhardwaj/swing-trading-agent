@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+token.json
+credentials.json
+
+# Private or bulky data: filings, prices, trades, exports, backups
+data/**
+!data/filings/
+!data/filings/.gitkeep
+*.csv
+*.xlsx
+*.parquet
+*.db
+*.sqlite*
+*.dump
+*.pdf
+
+# Local
+out/
+.DS_Store
+.idea/
+.vscode/
+.claude/settings.local.json
